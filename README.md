@@ -64,6 +64,10 @@ python -m pytest
 On Android, these commands can be run in a compatible Python terminal environment. Package
 availability can vary by Android device and Python distribution.
 
+## Android setup
+
+See [docs/ANDROID_SETUP.md](docs/ANDROID_SETUP.md) for Termux and Pydroid 3 instructions.
+
 ## API endpoints
 
 - `GET /health` — process health and version.
